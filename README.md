@@ -1,18 +1,18 @@
-# 🕵️ Detective Quest - Nível Aventureiro
+# Detective Quest - Nível Mestre 🕵️‍♂️🏰
 
-Este projeto é uma evolução do **Nível Novato**, agora com o recurso de **coleta de pistas**.  
-O jogador explora a mansão (representada como uma **árvore binária**) e coleta pistas espalhadas pelos cômodos.  
-As pistas são armazenadas em uma **árvore binária de busca (BST)** e exibidas em **ordem alfabética** ao final da exploração.
+Este é o último e mais desafiador nível do projeto da disciplina de Estruturas de Dados.  
+A missão é implementar um sistema que simula a exploração de uma mansão em forma de **árvore binária**, coleta de **pistas** armazenadas em uma **árvore de busca binária (BST)** e a associação dessas pistas a **suspeitos** por meio de uma **tabela hash**, culminando em um julgamento final.
 
 ---
 
-## 🎮 Funcionalidades
+## 🎯 Objetivo
 
--   Mansão representada como uma **árvore binária fixa**.
--   Cada cômodo pode conter uma **pista**.
--   Durante a exploração:
-    -   `(e)` Seguir para a esquerda
-    -   `(d)` Seguir para a direita
-    -   `(s)` Sair da exploração
--   Pistas encontradas são automaticamente adicionadas à **BST**.
--   Ao final, o programa exibe todas as pistas coletadas em **ordem alfabética**.
+O jogador deve explorar a mansão, coletar pistas em diferentes cômodos e, ao final, acusar um suspeito.  
+O sistema verificará automaticamente se há **pistas suficientes** para sustentar a acusação.
+
+## ▶️ Execução
+
+1. Compile o programa:
+    ```bash
+    gcc mestre.c -o mestre
+    ```
